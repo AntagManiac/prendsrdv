@@ -11,3 +11,5 @@ PrendsRDV is a simple appointment booking interface.
 - HTML
 - CSS
 - JavaScript
+
+Auteur : AntagManiac
